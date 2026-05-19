@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include calling_app *.css
+recursive-include calling_app *.csv
+recursive-include calling_app *.html
+recursive-include calling_app *.ico
+recursive-include calling_app *.js
+recursive-include calling_app *.json
+recursive-include calling_app *.md
+recursive-include calling_app *.png
+recursive-include calling_app *.py
+recursive-include calling_app *.svg
+recursive-include calling_app *.txt
+recursive-exclude calling_app *.pyc
