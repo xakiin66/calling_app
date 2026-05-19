@@ -9,7 +9,10 @@ app_license = "MIT"
 
 # Includes in <head>
 # ------------------
-
+# Inject JS on every page
+app_include_js = [
+    "/assets/calling_app/js/calling.js"
+]
 # include js, css files in header of desk.html
 # app_include_css = "/assets/calling_app/css/calling_app.css"
 # app_include_js = "/assets/calling_app/js/calling_app.js"
